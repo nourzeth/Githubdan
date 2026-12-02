@@ -4,7 +4,7 @@ on: [push]
 
 jobs:
   system-info:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-lates
 
     steps:
       - name: Show welcome message
